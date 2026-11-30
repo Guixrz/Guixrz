@@ -34,7 +34,7 @@
 </div>
 
 <!-- linguagens e ferramentas -->
-<h2 align="center">Languages & tools I use</h2>
+<h3 align="center">Languages & tools I use</h3>
 
 <table align="center" width="100%">
   <tr>
@@ -61,7 +61,7 @@
       <img width="12" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="32" alt="jupyter" />
     </td>
-    <td width="40%" align="center" valign="middle">
+    <td width="100%" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/Guixrz/Guixrz/languages-output/languages.svg" alt="languages graph" width="100%" />
     </td>
   </tr>
