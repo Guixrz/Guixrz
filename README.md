@@ -34,11 +34,11 @@
 </div>
 
 <!-- linguagens e ferramentas -->
-<h3 align="center">Languages & tools I use</h3>
+<h2 align="center">Languages & tools I use</h2>
 
 <table align="center" width="100%">
   <tr>
-    <td width="40%" align="center" valign="middle">
+    <td width="60%" align="center" valign="middle">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="python" />
       <img width="12" />
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="32" alt="pytorch" />
