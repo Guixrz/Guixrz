@@ -37,7 +37,7 @@
 <h3 align="center">Languages & tools I use</h3>
 
 <table align="center" width="80vw">
-  <tr width="100%">
+  <tr>
     <td width="100%" align="center" valign="middle">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="python" />
       <img width="12" />
