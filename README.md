@@ -36,7 +36,7 @@
 <!-- linguagens e ferramentas -->
 <h3 align="center">Languages & tools I use</h3>
 
-<table align="center" width="100%">
+<table align="center" width="80vw">
   <tr>
     <td width="60%" align="center" valign="middle">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="32" alt="python" />
