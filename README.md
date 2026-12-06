@@ -63,7 +63,7 @@
 <table align="center">
   <tr>
     <td width="430" align="center" valign="middle">
-      <img src="https://github-readme-stats.vercel.app/api?username=Guixrz&show_icons=true&theme=gotham&hide_border=false" alt="GitHub stats" width="410" />
+      <img src="https://raw.githubusercontent.com/Guixrz/Guixrz/languages-output/stats.svg" alt="GitHub stats" width="410" />
     </td>
     <td width="350" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/Guixrz/Guixrz/languages-output/languages.svg" alt="languages graph" width="330" />
