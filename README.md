@@ -63,30 +63,10 @@
 <table align="center">
   <tr>
     <td width="430" align="center" valign="middle">
-      <img src="https://raw.githubusercontent.com/Guixrz/Guixrz/languages-output/stats.svg?v=2" alt="GitHub stats" width="410" />
+      <img src="https://raw.githubusercontent.com/Guixrz/Guixrz/languages-output/stats.svg?v=3" alt="GitHub stats" width="410" />
     </td>
     <td width="350" align="center" valign="middle">
       <img src="https://raw.githubusercontent.com/Guixrz/Guixrz/languages-output/languages.svg" alt="languages graph" width="330" />
-    </td>
-  </tr>
-</table>
-
-<!-- 2 melhores repositorios -->
-<h3 align="center">Best repositories</h3>
-
-<table align="center" width="100%" border="0">
-  <tr>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Guixrz/studies-gsap.js">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=Guixrz&repo=studies-gsap.js&theme=gotham" alt="studies-gsap.js" width="100%" />
-          </a>
-      </h4>
-    </td>
-    <td width="50%" valign="top">
-      <h4><a href="https://github.com/Guixrz/Sistema-Gerenciamento-Extensao">
-            <img src="https://github-readme-stats.vercel.app/api/pin/?username=Guixrz&repo=Sistema-Gerenciamento-Extensao&theme=gotham" alt="Sistema-Gerenciamento-Extensao" width="100%" />
-          </a>
-      </h4>
     </td>
   </tr>
 </table>
