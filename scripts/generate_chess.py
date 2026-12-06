@@ -3,14 +3,9 @@
 Gera dist/chess.svg: suas contribuições recentes viram um tabuleiro de xadrez,
 as peças fazem a combinação  1.Qa8+!! Kxa8  2.Nxb6+ Kb8  3.Nd7#,
 o rei preto explode e tudo volta a ser quadradinhos. O ciclo se repete.
-
-Uso:
-  GITHUB_USER=seu_usuario GITHUB_TOKEN=xxx python scripts/generate_chess.py
-  python scripts/generate_chess.py --frame 22.3 teste.svg   (imagem estática de um instante, p/ testes)
 """
 import os, sys, json, math, random, urllib.request, datetime
 
-# ---------------------------------------------------------------- layout
 W, H = 840, 260
 T = 36.0                      # duração do ciclo (segundos)
 CELL, PITCH, COLS = 12, 15, 52
@@ -19,12 +14,11 @@ GY = (H - (7 * PITCH - 3)) / 2
 SQ = 26
 BX, BY = (W - 8 * SQ) / 2, (H - 8 * SQ) / 2
 MID0 = 22                     # primeira coluna (de 0..51) que vira tabuleiro
-S0 = CELL / SQ                # escala do quadrado quando ainda é "quadradinho"
-LV = ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353']   # tema escuro do GitHub
+S0 = CELL / SQ               
+LV = ['#161b22', '#0e4429', '#006d32', '#26a641', '#39d353']   
 LIGHT, DARK = '#a7d8a0', '#2e7d46'
-MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec']  # troque por 'Jan','Fev','Mar','Abr','Mai','Jun','Jul','Ago','Set','Out','Nov','Dez' se quiser em português
+MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'] 
 
-# ---------------------------------------------------------------- dados
 def fetch_levels(user, token):
     """Retorna matriz [semana][dia] com níveis 0..4 das últimas 52 semanas."""
     counts = None
@@ -77,7 +71,6 @@ def glyph(kind, white):
 def sq(col, row): return (BX + col * SQ, BY + row * SQ)
 def cell_xy(c, r): return (GX + c * PITCH, GY + r * PITCH)
 
-# ---------------------------------------------------------------- roteiro
 # (id, tipo, branca?, casa inicial (col,row), movimentos [(t0,t1,destino)], some_em)
 T_IN = 8.7
 END_SHRINK = (25.2, 25.8)
@@ -98,7 +91,7 @@ pieces_def = [
  ('bp3','P',0,(6,1),[],None), ('bp4','P',0,(7,1),[],None),
  ('bp5','P',0,(1,2),[],(17.25,17.5)),                    # peão b6 capturado
 ]
-HL = [  # destaques vermelhos (xeque / xeque duplo / mate)
+HL = [
  ('h1',(1,0),13.0,14.5), ('h2',(0,0),17.4,18.4), ('h3',(1,0),21.4,22.1),
 ]
 BADGE = (13.0, 14.6)
@@ -108,9 +101,8 @@ _r = random.Random(5)
 for k in range(16):
     a = k / 16 * 2 * math.pi + _r.uniform(-.2, .2); d = _r.uniform(22, 46)
     SHARDS.append((math.cos(a) * d, math.sin(a) * d, _r.choice(['#ff9f1c', '#ffd166', '#ff4d4d', '#ffffff']), _r.uniform(1.6, 3.2)))
-TA, TR = 6.5, 26.2          # início da transformação / início da volta
+TA, TR = 6.5, 26.2         
 
-# ---------------------------------------------------------------- animação
 def smooth(u): return u * u * (3 - 2 * u)
 def val(keys, t):
     if t <= keys[0][0]: return keys[0][1]
@@ -137,7 +129,6 @@ def op_keys(spans, fade=0.15):
         k += [(a, {'o': 0}), (a + fade, {'o': o}), (b - fade, {'o': o}), (b, {'o': 0})]
     return k + [(T, {'o': 0})]
 
-# ---------------------------------------------------------------- construção
 def build(levels, starts, frame=None):
     static = frame is not None
     css, body = [], []
